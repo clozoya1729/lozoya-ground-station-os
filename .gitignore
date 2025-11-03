@@ -53,3 +53,51 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+
+# Build outputs
+build/
+dist/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.map
+
+# Tooling
+.cache/
+.ccls-cache/
+.vscode/
+.idea/
+.clangd/
+compile_commands.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python venvs (if any)
+.venv/
+venv/
+__pycache__/
+
+# Node (if any dashboards/tools)
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
